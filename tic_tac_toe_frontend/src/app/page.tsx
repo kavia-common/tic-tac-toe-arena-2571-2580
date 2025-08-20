@@ -2,11 +2,6 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
-/**
- * PUBLIC_INTERFACE
- * Home page component rendering the Tic-Tac-Toe game UI and logic.
- * Client component by design for interactive gameplay.
- */
 type Player = 'X' | 'O';
 type Cell = Player | null;
 type Mode = 'AI' | '2P';

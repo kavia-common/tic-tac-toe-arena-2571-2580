@@ -24,23 +24,12 @@ Getting started
 2. Run in development
    npm run dev
 
-3. Build production (server mode)
-   # Cleans stale artifacts and builds with telemetry disabled for CI-friendly logs
+3. Build production
    npm run build
-   # or in CI:
-   npm run build:ci
 
 4. Start production server
    npm start
 
-Operational notes
-- Server mode is used (no static export) to align with `next start`.
-- The `clean` step removes stale `.next` and `out` folders before each build to prevent chunk mismatch errors like `Error: Cannot find module './825.js'`.
-- Next.js telemetry is disabled in scripts for build/start to reduce noise in CI:
-  - `NEXT_TELEMETRY_DISABLED=1`
-- CI build optimizations:
-  - Disabled production source maps and removed most console statements in `next.config.ts` to reduce build time/size.
-
-Other
+Notes
 - The AI is heuristic-based for quick, fun play.
 - No environment variables are required.
